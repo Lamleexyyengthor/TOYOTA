@@ -1,0 +1,11 @@
+@import "tailwindcss";
+*{
+  font-family: 'phetsarath ot';
+}
+.sidebar_items {
+  @apply text-white text-[16px] w-[193px] h-[41px] rounded-[37px] py-2 px-4 cursor-pointer flex gap-2 items-center bg-[#E52020] hover:bg-white hover:text-red-500 transition-all duration-200;
+}
+
+.content_items {
+  @apply bg-white rounded h-28 w-full flex items-center justify-center text-3xl;
+}
